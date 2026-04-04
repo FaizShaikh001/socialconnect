@@ -1,0 +1,5 @@
+{
+  "name": "SocialConnect",
+  "description": "A fully functional social media application built with React, Tailwind CSS, and Supabase.",
+  "requestFramePermissions": []
+}
